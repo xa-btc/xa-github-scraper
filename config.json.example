@@ -1,0 +1,51 @@
+{
+  "SCANNER_NAME": "Python Web Monitor",
+  "REPOSITORIES": [
+    "django/django",
+    "pallets/flask"
+  ],
+  "REPO_LIST_FILE": "repositories.txt",
+  "DB_FILE": "db/python-web.db",
+  "DISCOVERY_ENABLED": false,
+  "DISCOVERY_QUERY": "ASGIHandler repo:django/django language:Python",
+  "DISCOVERY_KEYWORDS": [
+    "middleware",
+    "async views"
+  ],
+  "DISCOVERY_CONTEXT_TERMS": [
+    "Django",
+    "Flask"
+  ],
+  "LBEXPORT_API_KEYWORDS": [
+    "ASGIHandler",
+    "Blueprint",
+    "middleware"
+  ],
+  "LBEXPORT_PUBLIC_API_PATH_HINTS": [
+    "django/core/handlers",
+    "flask/sansio"
+  ],
+  "LBEXPORT_HIGH_PRIORITY_REPOS": [
+    "django/django",
+    "pallets/flask"
+  ],
+  "PR_PRIORITY_REPOS": [
+    "django/django"
+  ],
+  "PR_PRIORITY_STATES": [
+    "new",
+    "merged"
+  ],
+  "PR_MONITORING_ENABLED": true,
+  "SIG_ALERTS_ENABLED": false,
+  "GITHUB_SCAN_BLOCKER_ENABLED": false,
+  "TRANSLATION_ENABLED": false,
+  "CHANNEL_DEV_FEED": "",
+  "CHANNEL_PR_FEED": "",
+  "AUTHORIZED_USER_1": "",
+  "PR_ALERT_TERMS": [
+    "middleware",
+    "ASGI",
+    "Blueprint"
+  ]
+}

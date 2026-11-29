@@ -1,0 +1,17 @@
+# Public source and setup templates. Review each additional file before sharing.
+*
+!/.gitignore
+!/.env.example
+!/README.md
+!/requirements.txt
+!/discord_bot.py
+!/discord_bridge.py
+!/repo_monitor.py
+!/split_repo_monitor_db.py
+!/tests/
+!/tests/test_bug_fixes.py
+!/tests/test_discord_routes.py
+!/scanner_config.py
+!/github_credentials.py
+!/config.json.example
+!/LICENSE
