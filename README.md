@@ -1,4 +1,4 @@
-# GitHub Repo Monitor
+# XA GitHub Scraper
 
 A Python bot that follows commits and pull requests, posts updates to Discord, and keeps activity history in SQLite. Select a JSON profile to change repositories, discovery searches, PR alerts, and export priorities.
 
